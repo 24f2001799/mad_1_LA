@@ -1,0 +1,28 @@
+# Divyansh Tyagi
+
+**Email:** [abc@abc.com] | **Phone:** +91 XXXXX XXXXX
+
+## Education
+
+**IIT Madras Online Degree in Programming and Data Science**
+**Diploma Level (Ongoing)**
+
+**Foundation Level (Completed)**
+
+* Successfully completed all Foundation Level courses.
+* Built fundamentals in Programming, Mathematics, Statistics, and Data Science.
+
+## Skills
+
+* Python Programming
+* Data Analysis
+* Statistics
+* Problem Solving
+* Computational Thinking
+
+## Academic Interests
+
+* Data Science
+* Machine Learning
+* Analytics
+* Data Visualization
